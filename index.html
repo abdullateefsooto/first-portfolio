@@ -1,314 +1,571 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./assets/css/style.css">
-    <link rel="stylesheet" href="./assets/css/responsiveness.css">
-    <link rel="stylesheet" href="assets/fontawesome/css/all.css">
-    <title>my port-folio</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abdullateef Portfolio</title>
+  <link rel="stylesheet" href="./assets/css/index.css" />
+  <link rel="stylesheet" href="assets/fontawesome/css/all.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800;900&display=swap" rel="stylesheet" />
 </head>
 <body>
-    <header>
-        <div>
-            <div class="name"><img src="./assets/image/SA (1).png" alt=""></div>
-            <nav>
-                <ul id="myLinks">
-                    <li>
-                        <a href="#home">home <i class="fa-solid fa-home"></i></a>
-                    </li>
-                    <li>
-                        <a href="#about">about <i class="fa-solid fa-briefcase"></i></a>
-                    </li>
-                    <li>
-                        <a href="#portfolio">portfolio <i class="fa-solid fa-book"></i></a>
-                    </li>
-                    <li>
-                        <a href="#contact">contact <i class="fa-solid fa-commenting"></i></a>
-                    </li>
-                </ul>
-                <!-- <a href="javascript:void(0);" class="icon" onclick="myFunction()">
-                    <i class="fa-solid fa-bars"></i>
-                </a> -->
-                <div class="contain" onclick="myFunction(this)">
-                    <div class="bar1"></div>
-                    <div class="bar2"></div>
-                    <div class="bar3"></div>
-                </div>
-            </nav>
-  
-  
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <span class="logo-icon">◆</span>
+        Abdullateef
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="#contact" class="btn-glow">Let's Talk</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="dot"></span>
+          Available for Freelance
         </div>
-    </header>
-    <main>
-        <section class="soot" id="home">
-                <div class="both">
-                    <h1 class="sooto">i'm sooto abdullateef</h1>
-                    <h6 class="per">personal portfolio</h6>
-                </div>
-            <a href="http://wa.me/+2348066244696" target="_blank" class="btn-17">
-                <span class="text-container">
-                    <span class="text">
-                        hire me <i class="fa-solid fa-caret-down"></i>
-                    </span>
-
-                </span>
-            </a>
-        </section>
-        <section class="grid did" id="about">
-            <h1 class="aboutt">about <span class="pan">myself</span></h1>
-            <div>
-                <img src="./assets/image/ABDUL 1.jpg" alt="">
-            </div>
-            <div> 
-                <h1 class="about mob">about <span class="pan">myself</span></h1>
-                <p class="pp">I’m a full-stack developer with experience building modern web
-                    applications using HTML, CSS, Tailwind CSS, JavaScript, React, Vite,
-                    Next.js, Node.js, Express, and MongoDB. I’m an intermediate developer
-                    still growing fast, improving my backend skills, and building real-world
-                    projects.
-                    I’m motivated, quick to learn, and open to opportunities where I can
-                    grow, contribute, and work with a great team. Let’s connect!</p>
-            
-                    
-                    <div>
-                        <h1 class="skills">technical skills</h1>
-                        <ul>
-                            <li class="li">
-                                <span class="lag">
-                                    Programming Languages
-                                </span>
-                                <br>
-                                Javascript 
-                                <br>
-                                React.js 
-                                <br>
-                                Html 
-                                <br>
-                                Css
-                                <br>
-                                Next.js
-                            </li>
-                            <li class="li">
-                                <span class="lag">
-                                    Backend Technologies
-                                </span>
-                                <br>
-                                Node.js 
-                                <br>
-                                Express.js 
-                                <br>
-                                MongoDB
-                            </li>
-
-                             <li class="li">
-                                <span class="lag">
-                                    Frameworks
-                                </span>
-                                <br>
-                                React 
-                                <br>
-                                Tailwind css 
-                                <br>
-                            </li>
-                            <li class="li">
-                                <span class="lag">
-                                    Tools
-                                </span>
-                                <br>
-                                Visual Studio Code
-                                <br>
-                                Git
-                            </li>
-                            <li class="li">
-                                <span class="lag">
-                                    Version Control
-                                </span>
-                                 <br>
-                                 Github 
-                                 <br>
-                                 Gitlab
-                                </li>
-                                <li class="li">
-                                    <span class="lag">
-                                        Hosting Platform
-                                    </span>
-                                    <br>
-                                    Vercel 
-                                    <br>
-                                    Netlify 
-                                  </li>
-                         </ul>
-                    </div>
-
-                
-            </div>
-        </section>
-        <section id="portfolio">
-            <h1 class="about class">my <span class="pan">work</span></h1>
-                <div class="work-list">
-                    <div class="work">
-                        <img src="./assets/image/].jpeg" alt="">
-                        <div class="layer">
-                            <h2>Salon Website</h2>
-                            <p>Responsive website for a salon, built with Next.js and Tailwind CSS.  Show how easy it is to browse services, book appointments, and navigate the site
-                            </p>
-                            <a href="#"><i class="fa-solid fa-link"></i></a>
-                        </div>
-                    </div>
-                    <div class="work">
-                        <img src="./assets/image/eduma (1).jpg" alt="">
-                        <div class="layer">
-                            <h2>Accumeley</h2>
-                            <p>Accumeley is an e-learning platform that allows users to create and sell online courses
-                                 </p>
-                                 <a href="#"><i class="fa-solid fa-link"></i></a>
-                         </div>
-                    </div>
-                    <div class="work">
-                        <img src="./assets/image/movie_app.jpeg" alt="">
-                        <div class="layer">
-                            <h2>e.Movies</h2>
-                            <p>e. Movies is a movie app that allows users to search for movies, view their
-                                details, and add them to a watchlist</p>
-                                <a href="#"><i class="fa-solid fa-link"></i></a>
-        
-                        </div>
-                    </div>
-                </div>
-                <div class="gta">
-                    <a href="#" class="btn-donate btn">see more <i class="fa-solid fa-arrow-right"></i></a>
-                </div>
-                </div>
-            </div>
-        </section>
-        <section id="contact">
-            <h1 class="class about" >contact <span class="pan">me</span></h1>
-            <div class="grid">
-                <div class="all" >
-                    <h1 class="hot">hotline: <br /> <span class="span">
-                        08066244696
-                    </span></h1>
-                    <h1 class="hot">e-mail:
-                        <br />
-                        <span class="span">abdullateefopeyemi06@gmail.com</span>
-                    </h1>
-                    <h1 class="hot">location: 
-                        <br />
-                        <span class="span">
-                            1, olajide bakare street,idimu,lagos state
-                        </span>
-                    </h1>
-                    <div>
-                        <a href="./assets/doc/Abdullateef sooto resume.pdf" download class="btn-donate btn btc">Download Cv <i class="fa-solid fa-download"></i></a>
-                    </div>
-
-                </div>
-                <div>
-                    <form id="contact-form">
-                        <!-- To simplify the tutorial, the value is static. -->
-                        <div class="alll">
-                            <input type="hidden" name="time" value="Mar 10 2025 08:46">
-                            <div class="container">
-                                <label>Name</label>
-                                <br>
-                                <input type="text" name="fullname" placeholder="Fullname" required>
-                            </div>
-                            
-                            <div class="container">
-                                <label>Email</label>
-                                <br>
-                                <input type="email"  name="email" placeholder="user@gmail.com" required>
-                            </div>
-                            
-                            <div class="container">
-                                <label>Phone</label>
-                                <br>
-                                <input type="tel" name="phone" placeholder="+234" required>
-                            </div>
-                                                   
-                            <div class="text">
-                                <label>Message</label>
-                                <br>
-                                <textarea name="message" placeholder="feel free to get in touch"  required></textarea>
-                            </div>
-                            <input type="submit" class="btn-donate" value="Send message">
-                        </div>
-                    </form>
-                    <span id="msg"></span>
-            </div>
-            </div>
-        </section>
-    </main>
-    <footer class="footer">
-        <div class="foot">
-            <div class="bond">
-                <h1 class="foottitle"><img src="./assets/image/SA (1).png" alt=""></h1>
-                <h4 class="foot-title">follow and message me</h4>
-                <a href="http://wa.me/+2348066244696" target="_blank"><i class="fa-brands fa-whatsapp sonic"></i></a>
-                <a href="https://github.com/" target="_blank"><i class="fa-brands fa-github sonic"></i></a>
-                <a href="https://www.linkedin.com/in/abdullateef-sooto-660398350/" target="_blank"><i class="fa-brands fa-linkedin-in sonic"></i></a>
-                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=abdullateefopeyemi06@gmail.com" target="_blank"><i class="fa-solid fa-envelope sonic"></i></a>
-            </div>
+        <h1>
+          Building <span class="gradient-text">Digital</span><br />
+          Experiences That <span class="gradient-text">Matter</span>
+        </h1>
+        <p>
+          I'm Abdullateef — a full-stack developer crafting modern web applications
+          with React, Node.js, and a passion for clean, user-centered design.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn-primary">
+            <span>View My Work</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+          <a href="http://wa.me/+2348066244696" target="_blank" class="btn-outline">Get In Touch</a>
         </div>
-        <div class="copyright">
-            <p>&copy; 2025 sooto abdullateef. All rights reserved.</p>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-number">5+</span>
+            <span class="stat-label">Projects</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-number">1</span>
+            <span class="stat-label">Years Experience</span>
+          </div>          
         </div>
-    </footer>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-avatar">
+          <img src="assets/image/Abdul.jpg" alt="Abdullateef" />
+          <div class="avatar-ring"></div>
+        </div>
+        <div class="floating-card card-1">
+          <span>⚡</span>
+          <span>React</span>
+        </div>
+        <div class="floating-card card-2">
+          <span>🚀</span>
+          <span>Node.js</span>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    
-    <script>
-        //     function myFunction() {
-        //     var x = document.getElementById("myLinks");
-        //     if (x.style.display === "block") {
-        //         x.style.display = "none";
-        //     } else {
-        //         x.style.display = "block";
-        //     }
-        // }
-        function myFunction(x) {
-        x.classList.toggle("change");
-         var x = document.getElementById("myLinks");
-            if (x.style.display === "block") {
-                x.style.display = "none";
-            } else {
-                x.style.display = "block";
-                
-            }
-        }
-    </script>
-    <!-- emailjs sdk -->
-    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-    <script type="text/javascript"> 
-        (function() {
-            // https://dashboard.emailjs.com/admin/account
-            emailjs.init({
-              publicKey: "dkahon3xAhejKN5O9",
+  <!-- ===== ABOUT ===== -->
+  <section class="about" id="about">
+    <div class="section-header">
+      <span class="section-tag">About Me</span>
+      <h2 class="section-title">Passionate Developer &amp; <span class="gradient-text">Problem Solver</span></h2>
+      <p class="section-subtitle">
+        I turn complex problems into elegant, functional solutions.
+      </p>
+    </div>
+    <div class="about-grid">
+      <div class="about-card glass">
+        <p>
+          I'm a full-stack developer who loves building modern web applications.
+          From designing intuitive interfaces to crafting robust backends, I bring
+          ideas to life using HTML, CSS, Tailwind, JavaScript, React, Node.js,
+          Express, and MongoDB.
+        </p>
+        <p>
+          Currently expanding my skills and looking for opportunities to grow,
+          contribute, and work with amazing teams. Let's build something great together.
+        </p>
+        <div class="about-details">
+          <div class="detail">
+            <span class="detail-label"><i class="fa-solid fa-location-dot" style="color: rgb(236, 112, 112);"></i> Location</span>
+            <span class="detail-value">Lagos, Nigeria</span>
+          </div>
+          <div class="detail">
+            <span class="detail-label"><i class="fa-solid fa-envelope" style="color: rgb(233, 223, 223);"></i> Email</span>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=abdullateefopeyemi06@gmail.com" target="_blank" class=" details-value">abdullateefopeyemi06@gmail.com</a>
+          </div>
+          <div class="detail">
+            <span class="detail-label"><i class="fa-solid fa-user-check" style="color: rgb(76, 175, 80);"></i> Status</span>
+            <span class="detail-value badge-available">Available</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-image-wrapper">
+        <div class="about-image">
+          <img src="assets/image/codesys.avif" alt="Coding" />
+          <div class="image-glow"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+    <!-- ===== SKILLS ===== -->
+  <section class="skills" id="skills">
+    <div class="section-header">
+      <span class="section-tag">Skills &amp; Tools</span>
+      <h2 class="section-title">Technologies I <span class="gradient-text">Work With</span></h2>
+      <p class="section-subtitle">
+        My ever-growing toolkit for building modern web applications.
+      </p>
+    </div>
+    <div class="skills-grid">
+
+      <div class="skill-card">
+        <div class="icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 32 32">
+            <path d="M0 0h32v32H0z" fill="none" />
+            <path fill="#e65100" d="m4 4l2 22l10 2l10-2l2-22Zm19.72 7H11.28l.29 3h11.86l-.802 9.335L15.99 25l-6.635-1.646L8.93 19h3.02l.19 2l3.86.77l3.84-.77l.29-4H8.84L8 8h16Z" />
+          </svg>
+        </div>
+        <p>HTML</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 256 256">
+            <path d="M0 0h256v256H0z" fill="none" />
+            <g fill="none">
+              <rect width="256" height="256" fill="#0277bd" rx="60" />
+              <path fill="#ebebeb" d="m53.753 102.651l2.862 31.942h71.481v-31.942zM128.095 38H48l2.904 31.942h77.191zm0 180.841v-33.233l-.14.037l-35.574-9.605l-2.274-25.476H58.042l4.475 50.154l65.431 18.164z" />
+              <path fill="#fff" d="m167.318 134.593l-3.708 41.426l-35.625 9.616v33.231l65.483-18.148l.48-5.397l7.506-84.092l.779-8.578L208 38h-80.015v31.942h45.009l-2.906 32.709h-42.103v31.942z" />
+            </g>
+          </svg>
+        </div>
+        <p>CSS</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 256 256">
+            <path d="M0 0h256v256H0z" fill="none" />
+            <g fill="none">
+              <rect width="256" height="256" fill="#f0db4f" rx="60" />
+              <path fill="#323330" d="m67.312 213.932l19.59-11.856c3.78 6.701 7.218 12.371 15.465 12.371c7.905 0 12.889-3.092 12.889-15.12v-81.798h24.058v82.138c0 24.917-14.606 36.259-35.916 36.259c-19.245 0-30.416-9.967-36.087-21.996m85.07-2.576l19.588-11.341c5.157 8.421 11.859 14.607 23.715 14.607c9.969 0 16.325-4.984 16.325-11.858c0-8.248-6.53-11.17-17.528-15.98l-6.013-2.579c-17.357-7.388-28.871-16.668-28.871-36.258c0-18.044 13.748-31.792 35.229-31.792c15.294 0 26.292 5.328 34.196 19.247l-18.731 12.029c-4.125-7.389-8.591-10.31-15.465-10.31c-7.046 0-11.514 4.468-11.514 10.31c0 7.217 4.468 10.139 14.778 14.608l6.014 2.577c20.449 8.765 31.963 17.699 31.963 37.804c0 21.654-17.012 33.51-39.867 33.51c-22.339 0-36.774-10.654-43.819-24.574" />
+            </g>
+          </svg>
+        </div>
+        <p>JavaScript</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 256 256">
+            <path d="M0 0h256v256H0z" fill="none" />
+            <g fill="none">
+              <rect width="256" height="256" fill="#242938" rx="60" />
+              <path fill="#00d8ff" d="M128.001 146.951c10.304 0 18.656-8.353 18.656-18.656s-8.352-18.656-18.656-18.656s-18.656 8.353-18.656 18.656s8.353 18.656 18.656 18.656" />
+              <path stroke="#00d8ff" stroke-width="8.911" d="M128.002 90.363c25.048 0 48.317 3.594 65.862 9.635C215.003 107.275 228 118.306 228 128.295c0 10.409-13.774 22.128-36.475 29.649c-17.162 5.686-39.746 8.654-63.523 8.654c-24.378 0-47.463-2.786-64.819-8.717C41.225 150.376 28 138.506 28 128.295c0-9.908 12.41-20.854 33.252-28.12c17.61-6.14 41.453-9.812 66.746-9.812z" clip-rule="evenodd" />
+              <path stroke="#00d8ff" stroke-width="8.911" d="M94.981 109.438c12.514-21.698 27.251-40.06 41.249-52.24c16.864-14.677 32.914-20.425 41.566-15.436c9.017 5.2 12.288 22.988 7.463 46.41c-3.645 17.707-12.359 38.753-24.238 59.351c-12.179 21.118-26.124 39.724-39.931 51.792c-17.471 15.272-34.362 20.799-43.207 15.698c-8.583-4.946-11.865-21.167-7.747-42.852c3.479-18.323 12.21-40.812 24.841-62.723z" clip-rule="evenodd" />
+              <path stroke="#00d8ff" stroke-width="8.911" d="M95.012 147.578c-12.549-21.674-21.093-43.616-24.659-61.826c-4.293-21.941-1.258-38.716 7.387-43.72c9.009-5.216 26.052.834 43.934 16.712c13.52 12.004 27.403 30.061 39.316 50.639c12.214 21.098 21.368 42.473 24.929 60.461c4.506 22.764.859 40.157-7.978 45.272c-8.574 4.964-24.265-.291-40.996-14.689c-14.136-12.164-29.26-30.959-41.933-52.849Z" clip-rule="evenodd" />
+            </g>
+          </svg>
+        </div>
+        <p>React</p>
+      </div>
+      <div class="skill-card">
+        <div class="icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 32 32">
+          <path d="M0 0h32v32H0z" fill="none" />
+          <path fill="#a0f" d="M29.313 12h-6.664a1.427 1.427 0 0 1-1.1-2.24l4.398-6.676A.703.703 0 0 0 25.397 2H8.428a.62.62 0 0 0-.55.289l-5.77 8.627A.703.703 0 0 0 2.658 12h8.175a1.427 1.427 0 0 1 1.099 2.24l-4.48 6.676A.702.702 0 0 0 8 22l6.695.002A1.34 1.34 0 0 1 16 23.375v5.934a.652.652 0 0 0 1.168.433l12.694-16.586a.725.725 0 0 0-.55-1.156" />
+        </svg>
+
+        </div>
+        <p>vite</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 256 256">
+            <path d="M0 0h256v256H0z" fill="none" />
+            <g fill="none">
+              <rect width="256" height="256" fill="#242938" rx="60" />
+              <path fill="url(#SVGdgekOdZf)" fill-rule="evenodd" d="M83 110q9-36 45-36c36 0 40.5 27 58.5 31.5q18 4.502 31.5-13.5q-9 36-45 36c-36 0-40.5-27-58.5-31.5Q96.5 92 83 110m-45 54q9-36 45-36c36 0 40.5 27 58.5 31.5q18 4.502 31.5-13.5q-9 36-45 36c-36 0-40.5-27-58.5-31.5q-18-4.502-31.5 13.5" clip-rule="evenodd" />
+              <defs>
+                <linearGradient id="SVGdgekOdZf" x1="86.5" x2="163.5" y1="74" y2="185.5" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#32b1c1" />
+                  <stop offset="1" stop-color="#14c6b7" />
+                </linearGradient>
+              </defs>
+            </g>
+          </svg>
+        </div>
+        <p>Tailwind</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 256 256">
+            <path d="M0 0h256v256H0z" fill="none" />
+            <g fill="none">
+              <rect width="256" height="256" fill="#242938" rx="60" />
+              <path fill="#81cd39" d="M119.878 31.116c4.919-2.815 11.325-2.828 16.239 0c24.722 13.97 49.452 27.917 74.17 41.895c4.65 2.619 7.759 7.793 7.712 13.15v84.045c.035 5.579-3.382 10.877-8.287 13.436c-24.641 13.893-49.27 27.802-73.907 41.695c-5.019 2.87-11.554 2.649-16.418-.457c-7.387-4.282-14.787-8.544-22.175-12.822c-1.51-.9-3.212-1.616-4.278-3.08c.943-1.27 2.628-1.428 3.997-1.983c3.083-.981 5.916-2.555 8.748-4.082c.717-.49 1.591-.302 2.278.136c6.317 3.622 12.579 7.35 18.917 10.937c1.352.781 2.721-.256 3.877-.9c24.18-13.667 48.39-27.281 72.567-40.952c.896-.431 1.391-1.382 1.318-2.363c.017-27.725.004-55.454.009-83.18c.102-1.112-.542-2.136-1.549-2.592c-24.555-13.829-49.099-27.678-73.65-41.51a2.56 2.56 0 0 0-2.892-.005c-24.552 13.837-49.09 27.7-73.642 41.527c-1.003.457-1.676 1.464-1.557 2.58c.005 27.726 0 55.455 0 83.184a2.35 2.35 0 0 0 1.336 2.334c6.551 3.715 13.111 7.404 19.667 11.107c3.694 1.987 8.228 3.169 12.298 1.646c3.59-1.288 6.107-4.953 6.039-8.765c.034-27.563-.017-55.13.025-82.69c-.09-1.223 1.071-2.234 2.261-2.118c3.148-.022 6.3-.043 9.448.008c1.314-.03 2.218 1.288 2.056 2.52c-.013 27.738.034 55.476-.021 83.213c.008 7.393-3.029 15.437-9.867 19.054c-8.423 4.363-18.835 3.438-27.157-.746c-7.204-3.596-14.08-7.84-21.156-11.692c-4.918-2.545-8.318-7.864-8.283-13.439V86.161c-.052-5.468 3.182-10.736 7.975-13.317c24.637-13.903 49.27-27.818 73.902-41.728" />
+              <path fill="#81cd39" d="M141.372 89.335c10.745-.692 22.248-.41 31.917 4.884c7.487 4.056 11.637 12.57 11.769 20.887c-.209 1.121-1.382 1.74-2.453 1.663c-3.117-.004-6.236.043-9.353-.021c-1.323.051-2.091-1.168-2.257-2.337c-.896-3.98-3.067-7.921-6.812-9.841c-5.75-2.878-12.416-2.733-18.686-2.673c-4.577.242-9.499.639-13.377 3.33c-2.977 2.039-3.881 6.155-2.819 9.47c1.002 2.38 3.749 3.148 5.998 3.856c12.949 3.387 26.671 3.049 39.373 7.506c5.259 1.817 10.403 5.35 12.203 10.856c2.355 7.38 1.323 16.2-3.928 22.124c-4.258 4.875-10.459 7.529-16.644 8.97c-8.228 1.835-16.767 1.882-25.123 1.067c-7.857-.896-16.034-2.96-22.099-8.313c-5.187-4.504-7.72-11.522-7.469-18.294c.06-1.144 1.199-1.942 2.295-1.848c3.139-.025 6.279-.034 9.418.005c1.255-.09 2.184.994 2.249 2.176c.578 3.791 2.003 7.771 5.31 10.018c6.38 4.117 14.387 3.835 21.693 3.95c6.053-.268 12.848-.349 17.787-4.35c2.606-2.282 3.378-6.1 2.674-9.384c-.763-2.773-3.664-4.065-6.155-4.91c-12.783-4.043-26.659-2.576-39.318-7.149c-5.14-1.816-10.11-5.25-12.084-10.53c-2.755-7.473-1.493-16.717 4.308-22.44c5.656-5.695 13.82-7.888 21.583-8.672" />
+            </g>
+          </svg>
+        </div>
+        <p>Node.js</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 256 256">
+            <path d="M0 0h256v256H0z" fill="none" />
+            <g fill="none">
+              <rect width="256" height="256" fill="#023430" rx="60" />
+              <path fill="#10aa50" d="M171.173 107.591c-10.537-46.481-32.497-58.855-38.099-67.602A99 99 0 0 1 126.949 28c-.296 4.13-.84 6.73-4.35 9.862c-7.047 6.283-36.977 30.673-39.496 83.486c-2.347 49.242 36.2 79.605 41.292 82.744c3.916 1.927 8.685.041 11.012-1.728c18.581-12.752 43.969-46.75 35.786-94.773" />
+              <path fill="#b8c4c2" d="M128.545 177.871c-.97 12.188-1.665 19.27-4.129 26.235c0 0 1.617 11.603 2.753 23.894h4.019a224 224 0 0 1 4.384-25.732c-5.203-2.56-6.827-13.702-7.027-24.397" />
+              <path fill="#12924f" d="M135.565 202.275c-5.258-2.429-6.779-13.806-7.013-24.404a500 500 0 0 0 1.136-52.545c-.276-9.194.13-85.158-2.265-96.28a92 92 0 0 0 5.651 10.936c5.602 8.754 27.569 21.128 38.099 67.609c8.203 47.941-17.047 81.849-35.608 94.684" />
+            </g>
+          </svg>
+        </div>
+        <p>MongoDB</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 256 256">
+            <path d="M0 0h256v256H0z" fill="none" />
+            <g fill="none">
+              <rect width="256" height="256" fill="#242938" rx="60" />
+              <path fill="green" d="M228 182.937a12.73 12.73 0 0 1-15.791-6.005c-9.063-13.567-19.071-26.522-28.69-39.755l-4.171-5.56c-11.454 15.346-22.908 30.08-33.361 45.371a12.23 12.23 0 0 1-15.012 5.894l42.98-57.659l-39.978-52.1a13.29 13.29 0 0 1 15.847 5.56c9.285 13.568 19.572 26.523 29.802 40.257c10.287-13.623 20.462-26.634 29.97-40.09a11.95 11.95 0 0 1 14.901-5.56l-15.513 20.573c-6.95 9.174-13.789 18.404-21.017 27.356a5.56 5.56 0 0 0 0 8.285c13.289 17.626 26.466 35.307 40.033 53.433M28 124.5c1.168-5.56 1.89-11.621 3.503-17.292c9.619-34.195 48.818-48.43 75.785-27.245c15.791 12.4 19.739 29.97 18.961 49.764H37.286c-1.446 35.363 24.075 56.714 56.713 45.816a33.86 33.86 0 0 0 21.518-23.965c1.724-5.56 4.504-6.505 9.786-4.893a45.15 45.15 0 0 1-21.573 32.972a52.26 52.26 0 0 1-60.884-7.784a54.77 54.77 0 0 1-13.678-32.138c0-1.89-.723-3.781-1.112-5.56A861 861 0 0 1 28 124.5m9.397-2.391h80.456c-.501-25.632-16.681-43.814-38.254-43.98c-24.02-.334-41.201 17.458-42.258 43.869z" />
+            </g>
+          </svg>
+        </div>
+        <p>Express.js</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24">
+            <path d="M0 0h24v24H0z" fill="none" />
+            <path fill="currentColor" fill-rule="evenodd" d="M12.006 2a9.85 9.85 0 0 0-6.484 2.44a10.32 10.32 0 0 0-3.393 6.17a10.48 10.48 0 0 0 1.317 6.955a10.05 10.05 0 0 0 5.4 4.418c.504.095.683-.223.683-.494c0-.245-.01-1.052-.014-1.908c-2.78.62-3.366-1.21-3.366-1.21a2.7 2.7 0 0 0-1.11-1.5c-.907-.637.07-.621.07-.621c.317.044.62.163.885.346c.266.183.487.426.647.71c.135.253.318.476.538.655a2.08 2.08 0 0 0 2.37.196c.045-.52.27-1.006.635-1.37c-2.219-.259-4.554-1.138-4.554-5.07a4.02 4.02 0 0 1 1.031-2.75a3.77 3.77 0 0 1 .096-2.713s.839-.275 2.749 1.05a9.26 9.26 0 0 1 5.004 0c1.906-1.325 2.74-1.05 2.74-1.05c.37.858.406 1.828.101 2.713a4.02 4.02 0 0 1 1.029 2.75c0 3.939-2.339 4.805-4.564 5.058a2.47 2.47 0 0 1 .679 1.897c0 1.372-.012 2.477-.012 2.814c0 .272.18.592.687.492a10.05 10.05 0 0 0 5.388-4.421a10.47 10.47 0 0 0 1.313-6.948a10.32 10.32 0 0 0-3.39-6.165A9.85 9.85 0 0 0 12.007 2Z" clip-rule="evenodd" />
+          </svg>
+        </div>
+        <p>GitHub</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 256 256">
+            <path d="M0 0h256v256H0z" fill="none" />
+            <g fill="none">
+              <rect width="256" height="256" fill="#242938" rx="60" />
+              <path fill="#fff" d="m128 34l95 164.853H33z" />
+            </g>
+          </svg>
+        </div>
+        <p>Vercel</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 32 32">
+            <path d="M0 0h32v32H0z" fill="none" />
+            <path d="M29.95 8.631q-.008-.142-.021-.284q-.001-.036-.006-.071l-.023-.172l-.023-.177q-.01-.063-.023-.122l-.039-.22l-.04-.173l-.037-.166l-.05-.172q-.021-.08-.046-.16l-.06-.175l-.05-.149q-.041-.11-.083-.214l-.042-.104a7 7 0 0 0-.101-.226l-.038-.083c-.033-.071-.071-.14-.106-.208l-.048-.094q-.063-.115-.131-.228l-.035-.062a6 6 0 0 0-.149-.233l-.032-.05a7 7 0 0 0-.386-.519q-.005-.009-.015-.019a6.98 6.98 0 0 0-5.393-2.546V2l-.007.004h.002a7.1 7.1 0 0 0-2.721.548a6.99 6.99 0 0 0-4.199 5.46h-.005a9.3 9.3 0 0 1-.895 2.837h.014a9.31 9.31 0 0 1-8.323 5.128a9.3 9.3 0 0 1-4.48-1.144a.232.232 0 0 0-.344.203v.941H2v13.971h13.979v-6.987h.014v-3.493a3.494 3.494 0 0 1 3.495-3.493h3.495A6.9 6.9 0 0 0 26 15.287a6.995 6.995 0 0 0 3.95-6.656" />
+          </svg>
+        </div>
+        <p>Render</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 256 256">
+            <path d="M0 0h256v256H0z" fill="none" />
+            <g fill="none">
+              <rect width="256" height="256" fill="#242938" rx="60" />
+              <path fill="#2489ca" d="M33.716 100.208s-4.735-3.413.947-7.97l13.236-11.836s3.788-3.985 7.792-.513l122.149 92.479v44.346s-.059 6.964-8.996 6.194z" />
+              <path fill="#1070b3" d="m65.2 128.792l-31.484 28.623s-3.236 2.407 0 6.708l14.617 13.295s3.472 3.729 8.601-.513l33.378-25.309z" />
+              <path fill="#0877b9" d="m120.474 129.029l57.741-44.09l-.375-44.109s-2.466-9.627-10.692-4.616l-76.836 69.931z" />
+              <path fill="#3c99d4" d="M168.844 222.968c3.354 3.432 7.418 2.308 7.418 2.308l44.997-22.173c5.76-3.926 4.951-8.798 4.951-8.798V61.898c0-5.82-5.958-7.831-5.958-7.831l-38.999-18.8c-8.522-5.267-14.105.947-14.105.947s7.18-5.168 10.692 4.616v175.075a8 8 0 0 1-.769 3.453c-1.026 2.071-3.255 4.004-8.601 3.195z" />
+            </g>
+          </svg>
+        </div>
+        <p>VS Code</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 256 256">
+            <path d="M0 0h256v256H0z" fill="none" />
+            <g fill="none">
+              <rect width="256" height="256" fill="#f03c2e" rx="60" />
+              <g clip-path="url(#SVGg3D4Hd7H)">
+                <path fill="#fff" d="m224.225 119.094l-87.319-87.319a12.87 12.87 0 0 0-14.035-2.793a12.9 12.9 0 0 0-4.177 2.793L100.569 49.9l23 23c5.35-1.875 11.475-.594 15.737 3.669a15.31 15.31 0 0 1 3.631 15.831l22.169 22.169c5.363-1.85 11.55-.657 15.831 3.637a15.32 15.32 0 0 1 3.321 16.706a15.333 15.333 0 0 1-20.029 8.293c-1.86-.771-3.55-1.9-4.973-3.324c-4.5-4.5-5.612-11.125-3.337-16.669l-20.675-20.675v54.407a15.6 15.6 0 0 1 4.062 2.9a15.326 15.326 0 0 1-21.675 21.675a15.32 15.32 0 0 1-3.326-16.704a15.3 15.3 0 0 1 3.326-4.971c1.481-1.475 3.125-2.594 5.019-3.344v-54.913a15.2 15.2 0 0 1-5.019-3.343a15.315 15.315 0 0 1-3.3-16.757L91.644 58.814l-59.875 59.812a12.88 12.88 0 0 0-2.795 14.04a12.9 12.9 0 0 0 2.795 4.179l87.325 87.312a12.9 12.9 0 0 0 4.177 2.793a12.9 12.9 0 0 0 9.858 0a12.9 12.9 0 0 0 4.177-2.793l86.919-86.781a12.88 12.88 0 0 0 3.776-9.109a12.88 12.88 0 0 0-3.776-9.11" />
+              </g>
+              <defs>
+                <clipPath id="SVGg3D4Hd7H">
+                  <path fill="#fff" d="M28 28h200v200H28z" />
+                </clipPath>
+              </defs>
+            </g>
+          </svg>
+        </div>
+        <p>Git</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+ <section class="projects" id="projects">
+    <div class="section-header">
+      <span class="section-tag">Portfolio</span>
+      <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+      <p class="section-subtitle">
+        Each project tells a story — here are a few I'm especially proud of.
+      </p>
+    </div>
+
+    <div class="projects-container">
+
+      <!-- ========================================================== -->
+      <!-- 🏥  PROJECT 1: HOSPITAL MANAGEMENT SYSTEM UI               -->
+      <!-- ========================================================== -->
+      <div class="project-card featured">
+
+        <div class="project-image-wrapper">
+          <div class="project-image" style="background-image: url('assets/image/image.png');">
+          </div>
+          <div class="project-overlay">
+            <span class="featured-badge">⭐ Featured</span>
+          </div>
+        </div>
+
+        <div class="project-body">
+          <div class="project-header">
+            <h3>Medics+ | Hospital Management UI</h3>
+            <div class="project-links">
+              <a href="https://medics-jade.vercel.app/" target="_blank" class="project-link" title="Live Demo">
+                <i class="fa-duotone fa-solid fa-arrow-up-right-from-square" style="--fa-primary-color: rgb(0, 0, 0); --fa-primary-opacity: 0.94; --fa-secondary-color: rgb(0, 0, 0); --fa-secondary-opacity: 1;"></i>
+              </a>
+              <a href="https://github.com/abdullateefsooto/Medics" target="_blank" class="project-link" title="GitHub">
+                <i class="fa-brands fa-github" style="color: rgb(197, 187, 187);"></i>
+              </a>
+            </div>
+          </div>
+          <p>
+            A modern, responsive healthcare landing page built with React and Tailwind CSS. It features a clean, compassionate design with sections for departments, doctor profiles, and patient testimonials. The UI effectively communicates trust and professionalism, making it ideal for a medical services brand.
+          </p>
+          <div class="project-tags">
+            <span>React</span>
+            <span>Vite</span>
+            <span>Tailwind CSS</span>
+          </div>
+          <div class="project-actions">
+            <!-- <a href="#hospital-case-study" class="btn-detail">View Case Study →</a> -->
+          </div>
+        </div>
+      </div>
+
+      <!-- ========================================================== -->
+      <!--  PROJECT 2: E-COMMERCE PLATFORM                            -->
+      <!-- ========================================================== -->
+      <div class="project-card">
+        <div class="project-image-wrapper">
+          <div class="project-image" style="background-image: url('assets/image/image copy.png');"></div>
+        </div>
+        <div class="project-body">
+          <h3>Trending Products | E-Commerce Platform</h3>
+          <p>A full-featured e-commerce platform frontend built with React, featuring a customer storefront with key sales drivers (Free Shipping, Secure Payment) and a separate admin dashboard for managing products, orders, and site content.</p>
+          <div class="project-tags">
+            <span>React</span>
+            <span>Vite</span>
+            <span>Tailwind CSS</span>
+            <span>Admin Dashboard</span>
+          </div>
+          <div class="project-actions">
+            <a href="https://dcan-frontend-project.vercel.app/" target="_blank" class="btn-project"><i class="fa-duotone fa-solid fa-arrow-up-right-from-square" style="--fa-primary-color: rgb(0, 0, 0); --fa-primary-opacity: 0.94; --fa-secondary-color: rgb(0, 0, 0); --fa-secondary-opacity: 1;"></i> Live Demo</a>
+            <a href="https://github.com/abdullateefsooto/Dcan-frontend-project" target="_blank" class="btn-project-gh"><i class="fa-brands fa-github" style="color: rgb(197, 187, 187);"></i> GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ========================================================== -->
+      <!--  PROJECT 3: VEHICLE SERVICE UI                             -->
+      <!-- ========================================================== -->
+      <div class="project-card">
+        <div class="project-image-wrapper">
+          <div class="project-image" style="background-image: url('assets/image/image copy 2.png');"></div>
+        </div>
+        <div class="project-body">
+          <h3>Ar-Raman Sooto Autocare | Service UI</h3>
+          <p>A purpose-built, responsive website for an automotive service center. The design focuses on clarity and trust, using a structured layout to showcase a wide range of services (maintenance, collision repair, academy) and vehicle brands. The UI is clean and professional, making it easy for users to find the information they need.</p>
+          <div class="project-tags">
+            <span>React</span>
+            <span>Vite</span>
+            <span>Tailwind CSS</span>
+          </div>
+          <div class="project-actions">
+            <a href="https://arraman-sooto-autocare.vercel.app/" target="_blank" class="btn-project"> <i class="fa-duotone fa-solid fa-arrow-up-right-from-square" style="--fa-primary-color: rgb(0, 0, 0); --fa-primary-opacity: 0.94; --fa-secondary-color: rgb(0, 0, 0); --fa-secondary-opacity: 1;"></i> Live Demo</a>
+            <a href="https://github.com/abdullateefsooto/arraman-sooto" target="_blank" class="btn-project-gh"><i class="fa-brands fa-github" style="color: rgb(197, 187, 187);"></i> GitHub</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact" id="contact">
+    <div class="section-header">
+      <span class="section-tag">Get In Touch</span>
+      <h2 class="section-title">Let's Work <span class="gradient-text">Together</span></h2>
+      <p class="section-subtitle">
+        Have a project in mind? Let's talk about how we can bring it to life.
+      </p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fa-solid fa-envelope" style="color: rgb(233, 223, 223);"></i></div>
+          <div class="detai">
+            <h4>Email</h4>
+            <a class="details-value" href="mailto:abdullateefopeyemi06@gmail.com">abdullateefopeyemi06@gmail.com</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fa-solid fa-location-dot" style="color: rgb(236, 112, 112);"></i></div>
+          <div>
+            <h4>Location</h4>
+            <p>Lagos, Nigeria</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fa-solid fa-user-check" style="color: rgb(76, 175, 80);"></i></div>
+          <div>
+            <h4>Availability</h4>
+            <p class="badge-available">Open to Work</p>
+          </div>
+        </div>
+        <div class="contact-social">
+          <a href="https://github.com/abdullateefsooto" target="_blank"><i class="fa-brands fa-github" style="color: rgb(255, 255, 255);"></i></a>
+          <a href="https://www.linkedin.com/in/abdullateef-sooto-660398350/" target="_blank"><i class="fa-brands fa-linkedin" style="color: rgb(17, 0, 255);"></i></a>
+          <a href="http://wa.me/+2348066244696" target="_blank"><i class="fa-brands fa-whatsapp" style="color: rgb(20, 213, 26);"></i></a>
+        </div>
+      </div>
+      <form class="contact-form" id="contact-form">
+        <input type="text" name="fullname" placeholder="Your Name" required />
+        <input type="email" name="email" placeholder="Your Email" required />
+        <input type="text" name="phone" placeholder="Your Phone" required />
+        <textarea name="message" placeholder="Tell me about your project..." required></textarea>
+        <button type="submit" class="btn-primary">Send Message</button>
+        <!-- Toast Container -->
+<div id="toast-container" class="toast-container"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-container">
+      <p>© 2026 Abdullateef. Built with <span>❤️</span> and <span>☕</span></p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+  </script>
+
+  <script type="text/javascript">
+    // Init EmailJS
+    (function() {
+      emailjs.init({ publicKey: "dkahon3xAhejKN5O9" });
+    })();
+
+    // Form Submit Handler
+    document.addEventListener('DOMContentLoaded', function() {
+      const form = document.getElementById('contact-form');
+
+      if (form) {
+        form.addEventListener('submit', function(event) {
+          event.preventDefault();
+
+          const btn = form.querySelector('button[type="submit"]');
+          const originalText = btn.textContent;
+          btn.textContent = 'Sending...';
+          btn.disabled = true;
+
+          emailjs.sendForm('service_igulvid', 'template_llttjug', this)
+            .then(() => {
+              showToast('✅ Message sent successfully!', 'success');
+              form.reset();
+              btn.textContent = originalText;
+              btn.disabled = false;
+            })
+            .catch((error) => {
+              console.log('FAILED...', error);
+              showToast('❌ Failed to send. Please try again.', 'error');
+              btn.textContent = originalText;
+              btn.disabled = false;
             });
-        })();
-    </script>
-        <!-- form process -->
-        <script type="text/javascript">
-            window.onload = function() {
-                document.getElementById('contact-form').addEventListener('submit', function(event) {
-                    event.preventDefault();
-                    // these IDs from the previous steps
-                    emailjs.sendForm('service_igulvid', 'template_llttjug', this)
-                        .then(() => {
-                            console.log('SUCCESS!');
-                            msg.innerHTML = "Message sent successfully"
-                            setTimeout(function(){
-                                msg.innerHTML = ""
-                            },5000)
-                            document.getElementById('contact-form').reset()
+        });
+      }
+    });
 
-                        }, (error) => {
-                            console.log('FAILED...', error);
-                            document.getElementById('msg').innerHTML = "message failed"
-                        });
-                });
-            }
-            
-        </script>
+    // Toast Function
+    function showToast(message, type = 'success') {
+      const container = document.getElementById('toast-container');
+      if (!container) return;
+
+      const toast = document.createElement('div');
+      toast.className = `toast toast-${type}`;
+      toast.innerHTML = message;
+
+      container.appendChild(toast);
+
+      // Show
+      setTimeout(() => toast.classList.add('show'), 10);
+
+      // Auto remove after 4.5 seconds
+      setTimeout(() => {
+        toast.classList.remove('show');
+        toast.classList.add('hide');
+        setTimeout(() => toast.remove(), 400);
+      }, 4500);
+
+      // Click to dismiss
+      toast.addEventListener('click', () => {
+        toast.classList.remove('show');
+        toast.classList.add('hide');
+        setTimeout(() => toast.remove(), 400);
+      });
+    }
+  </script>
+
 </body>
 </html>
